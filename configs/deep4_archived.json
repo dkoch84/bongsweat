@@ -1,0 +1,29 @@
+{
+  "name": "deep4_archived",
+  "status": "archived",
+  "description": "Back-burner. Targets image-10.png — magenta/purple/cyan LUT-cycle palette at deep zoom (6e-20). Not iterating further for now; preserved here so the render can be reproduced exactly when we return to it. Note: ~3% pixel glitch rate at this depth, fix needs glitch rebasing.",
+  "target_reference": "image-10.png",
+  "center_re": "-1.7686678628374888126274195",
+  "center_im": "0.0016455805468202094303259",
+  "radius": 6e-20,
+  "size": 4500,
+  "max_iter": 20000,
+  "palette": {
+    "type": "lut_cyclic",
+    "stops": [
+      [200,  60, 200],
+      [130,  50, 220],
+      [240, 100, 180],
+      [ 60, 200, 220],
+      [240,  80,  60],
+      [ 80, 220, 100]
+    ],
+    "period": 15.0
+  },
+  "overlay": {
+    "bin_strength": 0.12,
+    "dem_strength": 0.3
+  },
+  "output": "deep4_archived.png",
+  "snapshot": "deep4_archived.png"
+}

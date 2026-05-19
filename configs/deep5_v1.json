@@ -1,0 +1,29 @@
+{
+  "name": "deep5_v1",
+  "rank": 3,
+  "status": "gold",
+  "palette_locked": true,
+  "center_locked": true,
+  "description": "Gold — LOCKED (palette + center). deep5 / image-9 family. LUT-cyclic palette: peach (outer field) → cyan → lime, broad bands at period 200, stop order chosen so the outer disc lands on peach. Rendered on GPU at SIZE=4500, NMax 200000. User-approved as of 2026-05-13.",
+  "target_reference": "image-9.png",
+  "center_re": "-1.768667862837488812627419470",
+  "center_im":  "0.001645580546820209430325900",
+  "radius": 2.7e-22,
+  "size": 4500,
+  "max_iter": 200000,
+  "palette": {
+    "type": "lut_cyclic",
+    "stops": [
+      [180, 230, 100],
+      [240, 180, 130],
+      [ 50, 220, 230]
+    ],
+    "period": 200.0
+  },
+  "overlay": {
+    "bin_strength": 0.12,
+    "dem_strength": 0.3
+  },
+  "output": "deep5_v1.png",
+  "snapshot": "deep5_v1.png"
+}

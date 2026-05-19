@@ -1,0 +1,30 @@
+{
+  "name": "deep7_v1",
+  "rank": 1,
+  "status": "gold",
+  "description": "Gold-standard render targeting image-12.png — coral/peach background, magenta details, cyan-turquoise inner accents, green grace notes. Rendered on GPU at SIZE=4500 (9000×9000). #1 of all variants as of 2026-05-13.",
+  "target_reference": "image-12.png",
+  "center_re": "-1.7686678628374888126274",
+  "center_im": "0.0016455805468202094303",
+  "radius": 7e-17,
+  "size": 4500,
+  "max_iter": 20000,
+  "palette": {
+    "type": "lut_cyclic",
+    "stops": [
+      [240, 130,  80],
+      [240, 100,  80],
+      [240, 160,  60],
+      [220,  80, 180],
+      [ 60, 200, 220],
+      [ 80, 200, 100]
+    ],
+    "period": 18.0
+  },
+  "overlay": {
+    "bin_strength": 0.12,
+    "dem_strength": 0.3
+  },
+  "output": "deep7_v1.png",
+  "snapshot": "deep7_v1.png"
+}

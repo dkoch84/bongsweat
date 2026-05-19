@@ -1,0 +1,32 @@
+{
+  "name": "deep3_archived",
+  "status": "archived",
+  "description": "Back-burner. Targets image-8.png — narrow rainbow rings on lavender background, sqrt-smooth phased so yellow lands at the outer edge. Not iterating further for now; preserved here so the render can be reproduced exactly when we return to it.",
+  "target_reference": "image-8.png",
+  "center_re": "-1.768667862837",
+  "center_im": "0.001645580546",
+  "radius": 1e-7,
+  "size": 4500,
+  "max_iter": 50000,
+  "palette": {
+    "type": "narrow_rings",
+    "background": [185, 140, 225],
+    "ring_colors": [
+      [240, 220,  80],
+      [230,  70,  70],
+      [240, 140,  60],
+      [220,  80, 180],
+      [ 80, 220, 100]
+    ],
+    "period": 0.4,
+    "phase_smooth": 200.0,
+    "ring_width": 0.25,
+    "scaling": "sqrt"
+  },
+  "overlay": {
+    "bin_strength": 0.12,
+    "dem_strength": 0.3
+  },
+  "output": "deep3_archived.png",
+  "snapshot": "deep3_archived.png"
+}
